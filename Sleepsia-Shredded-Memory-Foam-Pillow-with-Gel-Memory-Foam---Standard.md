@@ -24,11 +24,13 @@ Neck pain and stiffness are a major contributor to both physical and mental heal
 
 
 <a href="https://www.amazon.ca/Sleepsia-Memory-Pillows-Washable-Sleeping/dp/B07DRC36C7">Bamboo Pillows</a>
-<a href="https://www.amazon.ca/Sleepsia-Memory-Pillows-Washable-Sleeping/dp/B07DRC36C7">Best Bamboo Pillow</a>
+
 <a href="https://www.amazon.ca/Sleepsia-Memory-Pillows-Washable-Sleeping/dp/B07DRC36C7">Pillow Bamboo</a>
+
 <a href="https://www.amazon.ca/Sleepsia-Memory-Pillows-Washable-Sleeping/dp/B07DRC36C7">Pillows Bamboo</a>
+
 <a href="https://www.amazon.ca/Sleepsia-Memory-Pillows-Washable-Sleeping/dp/B07DRC36C7">Buy Bamboo Pillow</a>
-<a href="https://www.amazon.ca/Sleepsia-Memory-Pillows-Washable-Sleeping/dp/B07DRC36C7">Shredded Memory Foam Pillow</a>
+
 
 
 
