@@ -29,4 +29,5 @@ Neck pain and stiffness are a major contributor to both physical and mental heal
 
 
 <a href="https://www.amazon.com/RONKOFF-Shredded-Adjustable-Hypoallergenic-Breathable/dp/B0868T42PJ">Cooling Pillow</a>
+
 <a href="https://www.amazon.com/RONKOFF-Shredded-Adjustable-Hypoallergenic-Breathable/dp/B0868T42PJ">Cooling Pillow Amazon</a>
