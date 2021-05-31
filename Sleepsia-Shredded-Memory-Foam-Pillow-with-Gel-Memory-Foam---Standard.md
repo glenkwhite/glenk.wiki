@@ -3,7 +3,7 @@ You can remove most of the foam to make the pillow as flat as possible and use i
 
 
 Pillow Protector
-When looking at  sleepsia Shredded Memory Foam <a href="https://www.amazon.ca/Sleepsia-Memory-Pillows-Washable-Sleeping/dp/B07DRC36C7">Shredded Memory Foam Pillow</a>
+When looking at  sleepsia Shredded Memory Foam <a href="https://www.amazon.ca/Sleepsia-Memory-Pillows-Washable-Sleeping/dp/B07DRC36C7">Best Bamboo Pillow</a>
  with Gel Memory Foam – Standard, you need to take a closer look at different pillow protectors available. While some people go with cotton covers, we recommend bamboo fiber covers, as they provide the following benefits:
 Ventilation
 Bamboo covers perfectly complement the ventilation offered by shredded memory foam pillows. Because of the use of bamboo rayon fabric, the cover contains small pores, which enable the hot air to escape out easily.
